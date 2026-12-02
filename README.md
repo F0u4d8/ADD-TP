@@ -18,6 +18,7 @@ Chaque TP est publié sur sa **propre branche**.
 | `tp2` | TP 2 — Nettoyer, imputer, visualiser (`TP2/FR`, `TP2/EN`) |
 | `tp3` | TP 3 — Normaliser et encoder (`TP3/FR`, `TP3/EN`) |
 | `tp4` | TP 4 — Corrélation et régression linéaire (`TP4/FR`, `TP4/EN`) |
+| `tp5` | TP 5 — Analyse en Composantes Principales (`TP5/FR`, `TP5/EN`) |
 
 Les notebooks existent en français et en anglais (dossiers `FR` / `EN` quand les deux versions existent).
 
@@ -99,6 +100,7 @@ Each lab is published on its **own branch**.
 | `tp2` | Lab 2 — Clean, impute, visualise (`TP2/FR`, `TP2/EN`) |
 | `tp3` | Lab 3 — Scale and encode (`TP3/FR`, `TP3/EN`) |
 | `tp4` | Lab 4 — Correlation and linear regression (`TP4/FR`, `TP4/EN`) |
+| `tp5` | Lab 5 — Principal Component Analysis (`TP5/FR`, `TP5/EN`) |
 
 Notebooks exist in French and English (`FR` / `EN` folders when both versions exist).
 
